@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "reference": "west-wall",
+  "screens": {
+    "west-wall": {"domain": "show-clock", "offset_us": 0, "uncertainty_us": 0},
+    "east-wall": {"domain": "show-clock", "offset_us": 0, "uncertainty_us": 0}
+  },
+  "cues": ["welcome", "midshow", "finale"],
+  "markers": [
+    {"cue": "welcome", "screen": "west-wall", "at_us": 1000000},
+    {"cue": "welcome", "screen": "east-wall", "at_us": 1000100},
+    {"cue": "midshow", "screen": "west-wall", "at_us": 2000000},
+    {"cue": "midshow", "screen": "east-wall", "at_us": 2000150},
+    {"cue": "finale", "screen": "west-wall", "at_us": 3000000},
+    {"cue": "finale", "screen": "east-wall", "at_us": 3000200}
+  ],
+  "max_skew_us": 500,
+  "max_drift_us": 150
+}
